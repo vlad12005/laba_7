@@ -1,0 +1,8 @@
+tests01_NOT_BUILT 0 0
+NPCTest.OrcCreation 3 0.00403517
+NPCTest.FightNotification 3 0.003657
+NPCTest.FactoryCreate 1 0.0164226
+NPCTest.IsClose 1 0.0123655
+NPCTest.MoveWithinBounds 1 0.0123707
+BattleTest.FightKills 1 0.0113969
+---

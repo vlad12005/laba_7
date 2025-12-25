@@ -1,0 +1,111 @@
+Start testing: Dec 25 22:27 RTZ 2 (????)
+----------------------------------------------------------
+1/4 Testing: NPCTest.FactoryCreate
+1/4 Test: NPCTest.FactoryCreate
+Command: "C:/Users/Vlad12005/Desktop/laba_7/build/test/tests01.exe" "--gtest_filter=NPCTest.FactoryCreate" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vlad12005/Desktop/laba_7/build/test
+"NPCTest.FactoryCreate" start time: Dec 25 22:27 RTZ 2 (????)
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Vlad12005\Desktop\laba_7\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = NPCTest.FactoryCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NPCTest
+[ RUN      ] NPCTest.FactoryCreate
+[       OK ] NPCTest.FactoryCreate (0 ms)
+[----------] 1 test from NPCTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NPCTest.FactoryCreate" end time: Dec 25 22:27 RTZ 2 (????)
+"NPCTest.FactoryCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: NPCTest.IsClose
+2/4 Test: NPCTest.IsClose
+Command: "C:/Users/Vlad12005/Desktop/laba_7/build/test/tests01.exe" "--gtest_filter=NPCTest.IsClose" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vlad12005/Desktop/laba_7/build/test
+"NPCTest.IsClose" start time: Dec 25 22:27 RTZ 2 (????)
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Vlad12005\Desktop\laba_7\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = NPCTest.IsClose
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NPCTest
+[ RUN      ] NPCTest.IsClose
+[       OK ] NPCTest.IsClose (0 ms)
+[----------] 1 test from NPCTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NPCTest.IsClose" end time: Dec 25 22:27 RTZ 2 (????)
+"NPCTest.IsClose" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: NPCTest.MoveWithinBounds
+3/4 Test: NPCTest.MoveWithinBounds
+Command: "C:/Users/Vlad12005/Desktop/laba_7/build/test/tests01.exe" "--gtest_filter=NPCTest.MoveWithinBounds" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vlad12005/Desktop/laba_7/build/test
+"NPCTest.MoveWithinBounds" start time: Dec 25 22:27 RTZ 2 (????)
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Vlad12005\Desktop\laba_7\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = NPCTest.MoveWithinBounds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NPCTest
+[ RUN      ] NPCTest.MoveWithinBounds
+[       OK ] NPCTest.MoveWithinBounds (0 ms)
+[----------] 1 test from NPCTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NPCTest.MoveWithinBounds" end time: Dec 25 22:27 RTZ 2 (????)
+"NPCTest.MoveWithinBounds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: BattleTest.FightKills
+4/4 Test: BattleTest.FightKills
+Command: "C:/Users/Vlad12005/Desktop/laba_7/build/test/tests01.exe" "--gtest_filter=BattleTest.FightKills" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vlad12005/Desktop/laba_7/build/test
+"BattleTest.FightKills" start time: Dec 25 22:27 RTZ 2 (????)
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Vlad12005\Desktop\laba_7\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = BattleTest.FightKills
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BattleTest
+[ RUN      ] BattleTest.FightKills
+[       OK ] BattleTest.FightKills (0 ms)
+[----------] 1 test from BattleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BattleTest.FightKills" end time: Dec 25 22:27 RTZ 2 (????)
+"BattleTest.FightKills" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 25 22:27 RTZ 2 (????)

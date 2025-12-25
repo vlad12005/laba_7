@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libbalagur_lib.a CMakeFiles/balagur_lib.dir/bear.cpp.obj CMakeFiles/balagur_lib.dir/npc.cpp.obj CMakeFiles/balagur_lib.dir/ork.cpp.obj CMakeFiles/balagur_lib.dir/squirrel.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libbalagur_lib.a
